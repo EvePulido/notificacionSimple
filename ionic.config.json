@@ -1,0 +1,7 @@
+{
+  "name": "notificacionesApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
